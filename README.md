@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35699457/README.md)
 # YouTube API ELT Pipeline
 
 An end-to-end Data Engineering project that extracts data from the YouTube Data API, loads it into PostgreSQL and transforms it into structured data for analysis.
