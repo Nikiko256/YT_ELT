@@ -1,4 +1,5 @@
 YouTube API ELT Pipeline
+
 This repository is an end-to-end Data Engineering Project that extracts data from the YouTube Data API, loads it into PostgreSQL and transforms it into structure data for analysis.
 
 The pipeline uses Apache Airflow for workflow orchestration, Docker for containerization, Soda for data quality validation and GitHub Actions for automated testing.
